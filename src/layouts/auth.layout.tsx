@@ -16,8 +16,10 @@ const AuthLayout = () => {
 
   // Si no está logueado, mostramos las rutas de autenticación (login, registro, etc.)
   return (
-    <div>
+    <div className="flex flex-con items-center justify-center min-h-screen bg-gray-50">
+      <div className="max-w-md w-full">
       <Outlet />
+      </div>
     </div>
   );
 };
